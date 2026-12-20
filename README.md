@@ -14,10 +14,7 @@ Solutions for the Lesson 10 assignment (Crunchbase organizations: pandas, JSON, 
 ## Setup
 
 1. Put `crunchbase_odm_orgs.csv` in the `data/` folder. Files in `data/` are ignored by git, so the CSV is not in the repo.
-2. Install the packages (once):
-   ```
-   pip install -r requirements.txt
-   ```
+2. Required Python packages: `pandas`, `flask` (install with `pip install pandas flask`).
 
 ## Run
 
